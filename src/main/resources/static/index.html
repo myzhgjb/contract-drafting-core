@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <title>合同起草与条款校验 · 长任务 Agent 工作台</title>
+    <link rel="stylesheet" href="/style.css"/>
+</head>
+<body>
+
+<header class="topbar">
+    <div class="brand">
+        <div class="logo">CD</div>
+        <div class="brand-text">
+            <h1>合同起草与条款校验</h1>
+            <p>模板驱动 · 风险规则版本化 · 版本留痕 · 人工复核门禁</p>
+        </div>
+    </div>
+    <div class="top-actions">
+        <span class="pill" id="ruleBadge">风险规则 --</span>
+        <span class="pill pill-ok" id="cpBadge">检查点 --</span>
+        <button class="btn primary" id="btnDemo">一键演示</button>
+        <button class="btn ghost" id="btnNew">新建合同</button>
+        <button class="btn ghost" id="btnReset">重置演示</button>
+    </div>
+</header>
+
+<main>
+    <section class="kpis" id="kpis"></section>
+
+    <div class="layout">
+        <aside class="panel">
+            <div class="panel-head">
+                <h2>合同列表</h2>
+                <span class="sub" id="listCount"></span>
+            </div>
+            <div class="item-list" id="contractList">
+                <div class="empty">还没有合同，点右上角「一键演示」生成 4 份</div>
+            </div>
+        </aside>
+
+        <section class="panel detail-panel" id="detail">
+            <div class="empty big">
+                <div class="empty-icon">◷</div>
+                <p>选择左侧合同查看条款树、风险结论与版本对比</p>
+            </div>
+        </section>
+    </div>
+</main>
+
+<div class="toast" id="toast"></div>
+<script src="/app.js"></script>
+</body>
+</html>

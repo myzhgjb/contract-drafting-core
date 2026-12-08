@@ -1,0 +1,25 @@
+server:
+  port: 8080
+  servlet:
+    encoding:
+      charset: UTF-8
+      force: true
+
+spring:
+  application:
+    name: contract-drafting
+  jackson:
+    default-property-inclusion: non_null
+    serialization:
+      write-dates-as-timestamps: false
+
+# 运行态数据（检查点 / 幂等账本 / 审批队列 / 审计）都落在项目目录 data/
+agent:
+  data-dir: ./data
+  # 审批超时升级提醒（分钟）
+  approval-escalate-minutes: 30
+
+logging:
+  level:
+    root: INFO
+    com.myzhgjb.contractdraft: INFO
